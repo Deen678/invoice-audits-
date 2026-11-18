@@ -83,3 +83,11 @@ Write a short Word report (with the `docx` npm package) and a CSV:
   the gap with an estimate unless the user asks, and then label it clearly
   as an estimate.
 - Keep the site's own wording for labels; don't invent new ones.
+
+## How documents are delivered (the owner's rule)
+Give documents to the owner as a **Claude Doc** that opens in the side panel,
+where they can read, edit and comment, instead of a Word file. The main
+session creates the doc with the Docs tools and opens it. Tell the owner they
+can export it from the doc's name > Export (Word, PDF or Markdown, or a copy to
+Google Docs or Notion). Keep producing a Word file only when the owner asks
+for one, or when a file must be attached somewhere.
