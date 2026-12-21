@@ -91,3 +91,7 @@ session creates the doc with the Docs tools and opens it. Tell the owner they
 can export it from the doc's name > Export (Word, PDF or Markdown, or a copy to
 Google Docs or Notion). Keep producing a Word file only when the owner asks
 for one, or when a file must be attached somewhere.
+
+## Rule out our own test setup (the owner's rule, always)
+
+A price can look wrong because of how we tested, not because of the site. Our connection goes out through several shared internet addresses that take turns, and some sites remember the currency, cart or language by address or from earlier visits. Before reporting a price as wrong or in the wrong currency, check it in a fresh browser and confirm the currency the page says it is showing. If our setup could be the cause and you can't rule it out, don't report it as a mismatch: say plainly why it couldn't be confirmed and ask the owner to check it in their own browser. If a finding turns out to come from our setup, withdraw it straight away and say how it happened.
