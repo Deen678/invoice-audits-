@@ -1,0 +1,44 @@
+{
+ "brand": "Designifi",
+ "website": "www.designifi.co",
+ "company": "Aurelius Ventures L.L.C-FZ",
+ "address": [
+  "Meydan Grandstand, 6th floor",
+  "Meydan Road, Nad Al Sheba",
+  "Dubai, U.A.E."
+ ],
+ "email": "support@designifi.co",
+ "phone": "+971 541556485",
+ "currencyField": "[USD / AED]",
+ "billCompany": true,
+ "descriptor": "DFAV",
+ "lines": [
+  {
+   "desc": "Design resource: [product name]",
+   "sub": "Digital download, sent to [customer email]"
+  },
+  {
+   "desc": "Bespoke design package: [service, e.g. User Interface Design]",
+   "sub": "As set out in service agreement [reference]"
+  }
+ ],
+ "totals": [
+  [
+   "Subtotal",
+   "[0.00]"
+  ],
+  [
+   "Tax",
+   "[0.00]"
+  ],
+  [
+   "Total paid ([USD / AED])",
+   "[0.00]"
+  ]
+ ],
+ "notes": [
+  "Delivery: digital products are sent to the email address used at sign-up, usually straight away and within 48 hours for larger files.",
+  "Refunds: digital learning products are final once downloaded. Bespoke design services are refunded in line with your service agreement. Send any refund request in writing within five working days of receiving the product, giving the reason.",
+  "Full terms: www.designifi.co/t&c · Questions: support@designifi.co"
+ ]
+}

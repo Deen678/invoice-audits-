@@ -1,0 +1,44 @@
+{
+ "brand": "Vizualuxe",
+ "website": "www.vizualuxe.com",
+ "company": "Aurelius Ventures L.L.C-FZ",
+ "address": [
+  "Meydan Grandstand, 6th floor",
+  "Meydan Road, Nad Al Sheba",
+  "Dubai, U.A.E."
+ ],
+ "email": "support@vizualuxe.com",
+ "phone": "+971 541556485",
+ "currencyField": "[USD / AED]",
+ "billCompany": true,
+ "descriptor": "VLAV, UAE",
+ "lines": [
+  {
+   "desc": "Design resource: [product name]",
+   "sub": "[Video / Software], digital download"
+  },
+  {
+   "desc": "Bespoke design package: [package name]",
+   "sub": "Consultations and design as agreed"
+  }
+ ],
+ "totals": [
+  [
+   "Subtotal",
+   "[0.00]"
+  ],
+  [
+   "Tax",
+   "[0.00]"
+  ],
+  [
+   "Total paid ([USD / AED])",
+   "[0.00]"
+  ]
+ ],
+ "notes": [
+  "Delivery: digital products are usually available straight after purchase, and within 48 hours at most.",
+  "Cancellations and refunds: a bespoke package can be cancelled free of charge before consultations start. After that, work already carried out is charged and the rest is refunded to the original payment method within 10 business days. A fully delivered project can no longer be cancelled.",
+  "Full terms: www.vizualuxe.com/t&c · Questions: support@vizualuxe.com"
+ ]
+}

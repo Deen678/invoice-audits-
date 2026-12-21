@@ -1,0 +1,39 @@
+{
+ "brand": "Simandtra",
+ "website": "www.simandtra.com",
+ "company": "DIGISTIQ ONLINE SELLER",
+ "address": [
+  "One Central, Building 2, 4th Floor, Office no 402",
+  "Dubai, UAE"
+ ],
+ "email": "support@simandtra.com",
+ "phone": "+971562566863",
+ "currencyField": "USD (US dollars)",
+ "billCompany": false,
+ "descriptor": "SMDS, UAE",
+ "lines": [
+  {
+   "desc": "eSIM data plan: [destination], [data, e.g. 1 GB], [validity, e.g. 7 days]",
+   "sub": "[Data only / Data + Cellular] · QR code and installation instructions sent to [customer email]"
+  }
+ ],
+ "totals": [
+  [
+   "Subtotal",
+   "[0.00]"
+  ],
+  [
+   "Taxes",
+   "Included in the price"
+  ],
+  [
+   "Total paid (USD)",
+   "[0.00]"
+  ]
+ ],
+ "notes": [
+  "Delivery: your eSIM QR code and installation instructions are sent to your registered email address and are also in your Simandtra account.",
+  "Refunds: eSIM purchases are final once delivered, except where our Refund Policy or the law allows a refund. Send any refund request in writing to support@simandtra.com within 14 days of the purchase date.",
+  "Full terms: www.simandtra.com/policy/terms · Questions: support@simandtra.com"
+ ]
+}
