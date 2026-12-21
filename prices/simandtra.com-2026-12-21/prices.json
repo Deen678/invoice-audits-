@@ -1,0 +1,930 @@
+{
+ "site": "https://simandtra.com",
+ "checked": "2026-12-21T10:14:07.532Z",
+ "pages": [
+  {
+   "page": "/",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Austria",
+       "prices": [
+        {
+         "text": "Starting from $0.90 USD",
+         "amounts": [
+          "$0.90"
+         ]
+        }
+       ],
+       "cardText": "Austria Starting from $0.90 USD"
+      },
+      {
+       "title": "Macao (China)",
+       "prices": [
+        {
+         "text": "Starting from $0.80 USD",
+         "amounts": [
+          "$0.80"
+         ]
+        }
+       ],
+       "cardText": "Macao (China) Starting from $0.80 USD"
+      },
+      {
+       "title": "Turks And Caicos Islands",
+       "prices": [
+        {
+         "text": "Starting from $5.00 USD",
+         "amounts": [
+          "$5.00"
+         ]
+        }
+       ],
+       "cardText": "Turks And Caicos Islands Starting from $5.00 USD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Rwanda",
+       "prices": [
+        {
+         "text": "Starting from $9.34 USD",
+         "amounts": [
+          "$9.34"
+         ]
+        }
+       ],
+       "cardText": "Rwanda Starting from $9.34 USD"
+      },
+      {
+       "title": "Maldives",
+       "prices": [
+        {
+         "text": "Starting from $11.74 USD",
+         "amounts": [
+          "$11.74"
+         ]
+        }
+       ],
+       "cardText": "Maldives Starting from $11.74 USD"
+      },
+      {
+       "title": "Greece",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Greece Starting from $0.60 USD"
+      },
+      {
+       "title": "Hong Kong (China)",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Hong Kong (China) Starting from $0.60 USD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/hong-kong-china",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/ME-12",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/ME-13",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/AS-21",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/EU-42",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/norway",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/singapore",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/AS-20",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/rwanda",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/canada",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/malaysia",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/oman",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/country-plans/pakistan",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/CN-3",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/AS-7",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/region-plans/AS-5",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/global-plans",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Custom Plan",
+       "prices": [
+        {
+         "text": "0.00 USD",
+         "amounts": [
+          "0.00 USD"
+         ]
+        }
+       ],
+       "cardText": "Custom Plan If you need a specific data amount or duration, create your own plan. 0.00 USD Add to cart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/destination",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Afghanistan",
+       "prices": [
+        {
+         "text": "Starting from $5.20 USD",
+         "amounts": [
+          "$5.20"
+         ]
+        }
+       ],
+       "cardText": "Afghanistan Starting from $5.20 USD"
+      },
+      {
+       "title": "Aland Islands",
+       "prices": [
+        {
+         "text": "Starting from $1.40 USD",
+         "amounts": [
+          "$1.40"
+         ]
+        }
+       ],
+       "cardText": "Aland Islands Starting from $1.40 USD"
+      },
+      {
+       "title": "Albania",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Albania Starting from $0.60 USD"
+      },
+      {
+       "title": "Algeria",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Algeria Starting from $0.60 USD"
+      },
+      {
+       "title": "Andorra",
+       "prices": [
+        {
+         "text": "Starting from $2.40 USD",
+         "amounts": [
+          "$2.40"
+         ]
+        }
+       ],
+       "cardText": "Andorra Starting from $2.40 USD"
+      },
+      {
+       "title": "Angola",
+       "prices": [
+        {
+         "text": "Starting from $11.30 USD",
+         "amounts": [
+          "$11.30"
+         ]
+        }
+       ],
+       "cardText": "Angola Starting from $11.30 USD"
+      },
+      {
+       "title": "Anguilla",
+       "prices": [
+        {
+         "text": "Starting from $6.00 USD",
+         "amounts": [
+          "$6.00"
+         ]
+        }
+       ],
+       "cardText": "Anguilla Starting from $6.00 USD"
+      },
+      {
+       "title": "Antigua And Barbuda",
+       "prices": [
+        {
+         "text": "Starting from $6.00 USD",
+         "amounts": [
+          "$6.00"
+         ]
+        }
+       ],
+       "cardText": "Antigua And Barbuda Starting from $6.00 USD"
+      },
+      {
+       "title": "Argentina",
+       "prices": [
+        {
+         "text": "Starting from $0.92 USD",
+         "amounts": [
+          "$0.92"
+         ]
+        }
+       ],
+       "cardText": "Argentina Starting from $0.92 USD"
+      },
+      {
+       "title": "Armenia",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Armenia Starting from $0.60 USD"
+      },
+      {
+       "title": "Australia",
+       "prices": [
+        {
+         "text": "Starting from $0.60 USD",
+         "amounts": [
+          "$0.60"
+         ]
+        }
+       ],
+       "cardText": "Australia Starting from $0.60 USD"
+      },
+      {
+       "title": "Austria",
+       "prices": [
+        {
+         "text": "Starting from $0.90 USD",
+         "amounts": [
+          "$0.90"
+         ]
+        }
+       ],
+       "cardText": "Austria Starting from $0.90 USD"
+      },
+      {
+       "title": "Azerbaijan",
+       "prices": [
+        {
+         "text": "Starting from $0.50 USD",
+         "amounts": [
+          "$0.50"
+         ]
+        }
+       ],
+       "cardText": "Azerbaijan Starting from $0.50 USD"
+      },
+      {
+       "title": "Bahamas",
+       "prices": [
+        {
+         "text": "Starting from $8.54 USD",
+         "amounts": [
+          "$8.54"
+         ]
+        }
+       ],
+       "cardText": "Bahamas Starting from $8.54 USD"
+      },
+      {
+       "title": "Bahrain",
+       "prices": [
+        {
+         "text": "Starting from $2.20 USD",
+         "amounts": [
+          "$2.20"
+         ]
+        }
+       ],
+       "cardText": "Bahrain Starting from $2.20 USD"
+      },
+      {
+       "title": "Bangladesh",
+       "prices": [
+        {
+         "text": "Starting from $1.02 USD",
+         "amounts": [
+          "$1.02"
+         ]
+        }
+       ],
+       "cardText": "Bangladesh Starting from $1.02 USD"
+      },
+      {
+       "title": "Barbados",
+       "prices": [
+        {
+         "text": "Starting from $5.88 USD",
+         "amounts": [
+          "$5.88"
+         ]
+        }
+       ],
+       "cardText": "Barbados Starting from $5.88 USD"
+      },
+      {
+       "title": "Belarus",
+       "prices": [
+        {
+         "text": "Starting from $2.30 USD",
+         "amounts": [
+          "$2.30"
+         ]
+        }
+       ],
+       "cardText": "Belarus Starting from $2.30 USD"
+      },
+      {
+       "title": "Belgium",
+       "prices": [
+        {
+         "text": "Starting from $0.90 USD",
+         "amounts": [
+          "$0.90"
+         ]
+        }
+       ],
+       "cardText": "Belgium Starting from $0.90 USD"
+      },
+      {
+       "title": "Belize",
+       "prices": [
+        {
+         "text": "Starting from $9.88 USD",
+         "amounts": [
+          "$9.88"
+         ]
+        }
+       ],
+       "cardText": "Belize Starting from $9.88 USD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "/compatibility",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/cookie-policy",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/change",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/SAAEQAKWOMBH-6",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/SA-18",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/CNJPKR-3",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/belgium",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/AF-29",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/brazil",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/italy",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/cameroon",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/mali",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/SGMYVNTHID-5",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/CB-25",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/EU-30",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/andorra",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/anguilla",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/EU-7",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/kazakhstan",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/chad",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/SGMYTH-3",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/burkina-faso",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/switzerland",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/estonia",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/CNHK-2",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/ME-6",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/region-plans/GL-139",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/afghanistan",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/aland-islands",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/albania",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/algeria",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/angola",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/antigua-and-barbuda",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/argentina",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/armenia",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/australia",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/austria",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/azerbaijan",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/bahamas",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/bahrain",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/bangladesh",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/barbados",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/belarus",
+   "error": "page.goto: Target page, context or browser has been closed"
+  },
+  {
+   "page": "/country-plans/belize",
+   "error": "page.goto: Target page, context or browser has been closed"
+  }
+ ]
+}
