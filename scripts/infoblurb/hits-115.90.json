@@ -1,0 +1,332 @@
+[
+ {
+  "id": 11,
+  "name": "E-Book (Creative Writing)",
+  "wc": 7975,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 9,
+  "name": "Website Content (Advertising)",
+  "wc": 14975,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 14,
+  "name": "White Paper (Creative Writing)",
+  "wc": 12175,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 13,
+  "name": "Creative Writing (Creative Writing)",
+  "wc": 11450,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 115.89600000000002
+ },
+ {
+  "id": 12,
+  "name": "Tech Writing (Creative Writing)",
+  "wc": 11450,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 115.89600000000002
+ },
+ {
+  "id": 11,
+  "name": "E-Book (Creative Writing)",
+  "wc": 1975,
+  "img": 2,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 115.90111775000001
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 22950,
+  "img": 3,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.89879149999999
+ },
+ {
+  "id": 13,
+  "name": "Creative Writing (Creative Writing)",
+  "wc": 5450,
+  "img": 3,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 115.89697875
+ },
+ {
+  "id": 12,
+  "name": "Tech Writing (Creative Writing)",
+  "wc": 5450,
+  "img": 3,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 115.89697875
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 8575,
+  "img": 5,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 115.89852560000001
+ },
+ {
+  "id": 6,
+  "name": "Email/Newsletter (Advertising, Social Media)",
+  "wc": 5575,
+  "img": 8,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.901027
+ },
+ {
+  "id": 5,
+  "name": "Marketing Content (Advertising)",
+  "wc": 5575,
+  "img": 8,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.901027
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 13975,
+  "img": 11,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.90395749999999
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 6750,
+  "img": 12,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.896314
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 9925,
+  "img": 12,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 115.899688575
+ },
+ {
+  "id": 3,
+  "name": "Website Policies (Corporate Content)",
+  "wc": 575,
+  "img": 15,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.902054
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 1925,
+  "img": 16,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 115.9011703125
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 3875,
+  "img": 20,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 115.89851924999999
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 18250,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 11,
+  "name": "E-Book (Creative Writing)",
+  "wc": 1725,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 9,
+  "name": "Website Content (Advertising)",
+  "wc": 8725,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 3,
+  "name": "Website Policies (Corporate Content)",
+  "wc": 4775,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 14,
+  "name": "White Paper (Creative Writing)",
+  "wc": 5925,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.9
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 14200,
+  "img": 2,
+  "qty": 1,
+  "ta": 1,
+  "q": 1,
+  "price": 115.895335325
+ },
+ {
+  "id": 13,
+  "name": "Creative Writing (Creative Writing)",
+  "wc": 1925,
+  "img": 2,
+  "qty": 1,
+  "ta": 1,
+  "q": 2,
+  "price": 115.898489375
+ },
+ {
+  "id": 12,
+  "name": "Tech Writing (Creative Writing)",
+  "wc": 1925,
+  "img": 2,
+  "qty": 1,
+  "ta": 1,
+  "q": 2,
+  "price": 115.898489375
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 5450,
+  "img": 5,
+  "qty": 1,
+  "ta": 1,
+  "q": 1,
+  "price": 115.89852560000001
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 6200,
+  "img": 6,
+  "qty": 1,
+  "ta": 1,
+  "q": 2,
+  "price": 115.8962234375
+ },
+ {
+  "id": 6,
+  "name": "Email/Newsletter (Advertising, Social Media)",
+  "wc": 2450,
+  "img": 8,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.901027
+ },
+ {
+  "id": 5,
+  "name": "Marketing Content (Advertising)",
+  "wc": 2450,
+  "img": 8,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.901027
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 5225,
+  "img": 10,
+  "qty": 1,
+  "ta": 1,
+  "q": 1,
+  "price": 115.90101792500002
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 3625,
+  "img": 12,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 115.89631399999999
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 7975,
+  "img": 2,
+  "qty": 2,
+  "ta": 0,
+  "q": 0,
+  "price": 115.89879149999999
+ }
+]

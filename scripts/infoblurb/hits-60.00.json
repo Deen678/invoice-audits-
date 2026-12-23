@@ -1,0 +1,212 @@
+[
+ {
+  "id": 8,
+  "name": "Article (Corporate Content)",
+  "wc": 500,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 16,
+  "name": "CV/Resume (Corporate Content)",
+  "wc": 500,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 15,
+  "name": "Cover Letter (Corporate Content)",
+  "wc": 500,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 13,
+  "name": "Creative Writing (Creative Writing)",
+  "wc": 2000,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 6,
+  "name": "Email/Newsletter (Advertising, Social Media)",
+  "wc": 3300,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 5,
+  "name": "Marketing Content (Advertising)",
+  "wc": 3300,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 10,
+  "name": "Press Release (Corporate Content, Social Media)",
+  "wc": 500,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 4700,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 12,
+  "name": "Tech Writing (Creative Writing)",
+  "wc": 2000,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 9,
+  "name": "Website Content (Advertising)",
+  "wc": 1000,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 3,
+  "name": "Website Policies (Corporate Content)",
+  "wc": 2200,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 6,
+  "name": "Email/Newsletter (Advertising, Social Media)",
+  "wc": 1800,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 60.0
+ },
+ {
+  "id": 5,
+  "name": "Marketing Content (Advertising)",
+  "wc": 1800,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 60.0
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 3200,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 60.0
+ },
+ {
+  "id": 3,
+  "name": "Website Policies (Corporate Content)",
+  "wc": 1200,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 60.0
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 6300,
+  "img": 4,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 59.998187249999994
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 1325,
+  "img": 7,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 59.997788400000005
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 1575,
+  "img": 1,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 7,
+  "name": "Blog (Creative Writing, Social Media)",
+  "wc": 1600,
+  "img": 2,
+  "qty": 1,
+  "ta": 1,
+  "q": 0,
+  "price": 59.99939575
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 950,
+  "img": 1,
+  "qty": 2,
+  "ta": 0,
+  "q": 0,
+  "price": 60.0
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Content, Creative Writing, Social Media)",
+  "wc": 200,
+  "img": 1,
+  "qty": 2,
+  "ta": 0,
+  "q": 2,
+  "price": 60.0
+ }
+]
