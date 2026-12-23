@@ -1,0 +1,92 @@
+[
+ {
+  "id": 7,
+  "name": "Blog Writing (Creative Writing and Social media writing)",
+  "wc": 7125,
+  "img": 1,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 68.83800000000001
+ },
+ {
+  "id": 7,
+  "name": "Blog Writing (Creative Writing and Social media writing)",
+  "wc": 7550,
+  "img": 2,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 68.84
+ },
+ {
+  "id": 20,
+  "name": "Emails & Newsletter (Social media writing)",
+  "wc": 1050,
+  "img": 2,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 68.83800000000001
+ },
+ {
+  "id": 21,
+  "name": "Marketing Content (Advertising writing)",
+  "wc": 1050,
+  "img": 2,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 68.83800000000001
+ },
+ {
+  "id": 7,
+  "name": "Blog Writing (Creative Writing and Social media writing)",
+  "wc": 3725,
+  "img": 2,
+  "qty": 1,
+  "ta": 0,
+  "q": 2,
+  "price": 68.83749999999999
+ },
+ {
+  "id": 20,
+  "name": "Emails & Newsletter (Social media writing)",
+  "wc": 650,
+  "img": 4,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 68.84
+ },
+ {
+  "id": 21,
+  "name": "Marketing Content (Advertising writing)",
+  "wc": 650,
+  "img": 4,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 68.84
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Writing and Creative Writing)",
+  "wc": 1900,
+  "img": 4,
+  "qty": 1,
+  "ta": 0,
+  "q": 1,
+  "price": 68.83800000000001
+ },
+ {
+  "id": 4,
+  "name": "Review Writing (Corporate Writing and Creative Writing)",
+  "wc": 1500,
+  "img": 6,
+  "qty": 1,
+  "ta": 0,
+  "q": 0,
+  "price": 68.84
+ }
+]
