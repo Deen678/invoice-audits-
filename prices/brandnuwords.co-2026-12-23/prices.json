@@ -1,0 +1,65 @@
+{
+ "site": "https://brandnuwords.co",
+ "checked": "2026-12-23T15:08:53.771Z",
+ "pages": [
+  {
+   "page": "/services",
+   "options": [],
+   "states": [
+    {
+     "option": "(as the page opens)",
+     "cards": [
+      {
+       "title": "Article Content",
+       "prices": [
+        {
+         "text": "Starting At $100.00",
+         "amounts": [
+          "$100.00"
+         ]
+        }
+       ],
+       "cardText": "Article Content Our copywriters and journalists work with B2B businesses to help them improve their brand profile and positioning through carefully crafted articles. Our well-researched and sharp content will be aimed for your exact B2B audience which will position you as a thought leader in your industry. Starting At $100.00"
+      },
+      {
+       "title": "E-Book Writing",
+       "prices": [
+        {
+         "text": "Starting At $150.00",
+         "amounts": [
+          "$150.00"
+         ]
+        }
+       ],
+       "cardText": "E-Book Writing Our ghostwriters will turn your imaginative ideas into a literary success. Our book writers at Brandnu Words focus on quality and depth of work, ensuring that the finished product reflects your narrative and engages and inspires your reader. Starting At $150.00"
+      },
+      {
+       "title": "Marketing Content",
+       "prices": [
+        {
+         "text": "Starting At $60.00",
+         "amounts": [
+          "$60.00"
+         ]
+        }
+       ],
+       "cardText": "Marketing Content Our writers at Brandnu Words will transform your marketing content strategy into a focused sales plan which promises to bring results and deliver ROI. Investing in our marketing content services can save you money in the long run. Starting At $60.00"
+      },
+      {
+       "title": "Website Content",
+       "prices": [
+        {
+         "text": "Starting At $120.00",
+         "amounts": [
+          "$120.00"
+         ]
+        }
+       ],
+       "cardText": "Website Content The writers at Brandnu Words can transform your website into a powerful and targeted sales tool using optimised content which is designed to bring you more visitors. Using powerful copy that persuades, we will build on-brand messaging which sounds like you. Starting At $120.00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
